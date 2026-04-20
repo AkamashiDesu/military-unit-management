@@ -1,0 +1,6 @@
+{
+  "name": "Military Unit Management",
+  "description": "Quản lý chiến sĩ, lịch trực ban, lịch gác đêm và ra vào đơn vị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
